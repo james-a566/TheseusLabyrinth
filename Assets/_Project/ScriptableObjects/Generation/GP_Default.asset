@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0ddbef06cf5746c9be7d268adce55f1, type: 3}
+  m_Name: GP_Default
+  m_EditorClassIdentifier: Assembly-CSharp::GenerationProfile
+  entrance: {fileID: 11400000, guid: 1ef3912a2f70c4b088f5513ec3852005, type: 2}
+  center: {fileID: 11400000, guid: 739153d680cbd4c3db177e791cab22de, type: 2}
+  VerticalWell: {fileID: 11400000, guid: e29d923a2f38d41a7adcd182b99d0803, type: 2}
